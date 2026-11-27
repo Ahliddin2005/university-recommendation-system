@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="tg">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Идоракунӣ — Маҷмӯи додаҳо</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <div class="top-bar">
+        <div class="container">
+          <div class="top-title">Системаи бақайдгирии довталабон</div>
+          <div class="lang">
+            <a href="#">Тоҷикӣ</a>
+            <span>|</span>
+            <a href="#">Русӣ</a>
+            <span>|</span>
+            <a href="#">Англисӣ</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="site-header">
+        <div class="container">
+          <div class="logo">DTT</div>
+          <div>
+            <div class="site-title">Донишгоҳи Техникии Тоҷикистон</div>
+            <div class="site-subtitle">ба номи М. Осимӣ • Таъсис 1956</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="page-title">
+          <div>
+            <h1>Идоракунӣ — Маҷмӯи додаҳо</h1>
+            <div class="muted">Воридкунии CSV/JSON + навсозии тестҳо аз Excel</div>
+          </div>
+          <a class="subtle-link" href="/">Ба саҳифаи асосӣ</a>
+        </div>
+
+        <main class="content">
+          <div class="panel">
+            <div class="section-title">Воридкунии таърихӣ (CSV/JSON)</div>
+            <input id="file" type="file" accept=".csv,.json" />
+            <div style="margin-top: 12px;">
+              <button id="importBtn">Ворид кардан</button>
+            </div>
+            <div id="importMsg" class="muted" style="margin-top: 8px;"></div>
+          </div>
+
+          <div class="panel">
+            <div class="section-title">Илова/Навсозии тестҳо (Excel/CSV)</div>
+            <div class="grid">
+              <div>
+                <label>Фан</label>
+                <select id="subjectCode">
+                  <option value="TJ">TJ — Забони тоҷикӣ</option>
+                  <option value="MATH">MATH — Математика</option>
+                  <option value="CHEM">CHEM — Химия</option>
+                  <option value="PHYS">PHYS — Физика</option>
+                </select>
+              </div>
+              <div>
+                <label>Файл (.xlsx ё .csv)</label>
+                <input id="questionsFile" type="file" accept=".xlsx,.csv" />
+              </div>
+            </div>
+            <div style="margin-top: 12px;">
+              <button id="importQuestionsBtn">Илова/Навсозии тестҳо</button>
+            </div>
+            <div id="questionsImportMsg" class="muted" style="margin-top: 8px;"></div>
+          </div>
+
+          <div class="panel">
+            <div class="section-title">Ихтисосҳо (Cluster 1)</div>
+            <table>
+              <thead>
+                <tr>
+                  <th>Code</th>
+                  <th>Title</th>
+                  <th>Subgroup</th>
+                </tr>
+              </thead>
+              <tbody id="majors"></tbody>
+            </table>
+          </div>
+        </main>
+      </div>
+    </div>
+    <script src="/static/admin.js"></script>
+  </body>
+</html>

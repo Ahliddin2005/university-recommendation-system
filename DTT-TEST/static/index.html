@@ -1,0 +1,149 @@
+﻿<!DOCTYPE html>
+<html lang="tg">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Саҳифаи асосӣ</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="container top-inner">
+        <div class="brand">
+          Низоми иттилоотии пешгӯӣ ва баҳодиҳии дохилшавӣ ба<br />
+          Донишгоҳи техникии Тоҷикистон ба номи<br />
+          академик М.С. Осимӣ
+        </div>
+        <a href="/admin.html" class="btn btn-secondary admin-btn">Панели админ</a>
+      </div>
+    </header>
+
+    <main class="container" style="padding-top: 18px; padding-bottom: 26px">
+      <p class="subtitle">
+        Аз рӯи 4 фан тест супоред ва таҳлили натиҷаҳо, профили дониш ва тавсияҳои
+        ихтисосро барои дохилшавӣ гиред.
+      </p>
+
+      <section class="grid grid-2" style="margin-top: 18px">
+        <article class="card">
+          <h2 class="section-title">Дар бораи лоиҳа</h2>
+          <p class="muted" style="margin-top: 0">
+            Платформа тестгузаронии довталабон, маълумоти таърихии дохилшавӣ ва алгоритми
+            пешгӯиро якҷо мекунад. Натиҷа: рӯйхати ихтисосҳои мувофиқ бо арзёбии эҳтимолият.
+          </p>
+
+          <div class="features">
+            <span class="chip">40 савол</span>
+            <span class="chip">4 фан</span>
+            <span class="chip">40 дақиқа</span>
+            <span class="chip">Таърих 2022-2024</span>
+          </div>
+
+          <div class="stats-grid">
+            <div class="stat">
+              <div class="v">4</div>
+              <div class="muted">фани тест</div>
+            </div>
+            <div class="stat">
+              <div class="v">100+</div>
+              <div class="muted">савол дар база</div>
+            </div>
+            <div class="stat">
+              <div class="v">Top 5</div>
+              <div class="muted">тавсия дар натиҷа</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2 class="section-title">Бақайдгирӣ ва оғоз</h2>
+          <p class="muted" style="margin-top: 0">
+            Шакли кӯтоҳро пур кунед. Пас аз ин система сессия сохта, тестро оғоз мекунад.
+          </p>
+
+          <div class="grid" style="margin-top: 10px">
+            <div>
+              <label for="firstName">Ном</label>
+              <input id="firstName" type="text" placeholder="Номро ворид кунед" />
+            </div>
+            <div>
+              <label for="lastName">Насаб</label>
+              <input id="lastName" type="text" placeholder="Насабро ворид кунед" />
+            </div>
+            <div>
+              <label for="contact">Телефон ё email</label>
+              <input id="contact" type="text" placeholder="+992..." />
+            </div>
+            <div class="btn-row">
+              <button id="startBtn" class="btn-primary">Оғози тест</button>
+            </div>
+            <div id="error" class="error" aria-live="polite"></div>
+          </div>
+        </article>
+      </section>
+
+      <section class="card" style="margin-top: 14px">
+        <h2 class="section-title">Чӣ тавр кор мекунад</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="k">1</div>
+            <div>
+              <strong>Бақайдгирии довталаб</strong>
+              <div class="muted">Профил ва сессияи тестӣ сохта мешавад.</div>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="k">2</div>
+            <div>
+              <strong>Супоридани тест</strong>
+              <div class="muted">Ҷавобҳо аз рӯи забони тоҷикӣ, математика, химия ва физика.</div>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="k">3</div>
+            <div>
+              <strong>Таҳлили натиҷаҳо</strong>
+              <div class="muted">Ҳисоби холҳо, профили дониш ва метрикаҳои нормализатсияшуда.</div>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="k">4</div>
+            <div>
+              <strong>Тавсияҳо</strong>
+              <div class="muted">Муқоиса бо маълумоти таърихӣ ва пешниҳоди Top 5 ихтисос.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="card" style="margin-top: 14px">
+        <h2 class="section-title">Тарзи ҳисобкунии тавсияҳо</h2>
+        <div class="muted">
+          Тавсияҳо бо формулаи шаффоф ҳисоб мешаванд:
+          <strong>FinalScore = 0.7*Fit + 0.3*Profile</strong>.
+        </div>
+        <div class="muted" style="margin-top: 6px;">
+          Fit аз маълумоти таърихии қабул ҳисоб мешавад, Profile бошад мувофиқати профили фанҳои шуморо бо ихтисос нишон медиҳад.
+        </div>
+        <div class="muted" style="margin-top: 6px;">
+          Бали умумӣ аз 4 фан бо вазнҳо ҳисоб мешавад:
+          0.15*TJ + 0.35*Math + 0.20*Chem + 0.30*Phys.
+        </div>
+      </section>
+      <section class="card" style="margin-top: 14px">
+        <div class="major-tools">
+          <h2 class="section-title" style="margin-bottom: 0">Рӯйхати ихтисосҳо</h2>
+          <div class="muted" id="majorsCount">Боргирӣ...</div>
+          <input id="majorSearch" type="text" placeholder="Ҷустуҷӯ аз рӯи код ё ном" />
+        </div>
+        <div id="majorsError" class="error" style="margin-top: 10px"></div>
+        <div id="majorsList" class="major-list" style="margin-top: 12px"></div>
+      </section>
+
+      
+    </main>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
+
+

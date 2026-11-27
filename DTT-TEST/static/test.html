@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="tg">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Тест</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="container top-inner">
+        <div class="brand">Тест</div>
+        <div id="timer">40:00</div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="card instruction-card">
+        <details class="accordion">
+          <summary>Дастури муфассал барои корбар<br>
+            Пеш аз оғоз хонед: дастури муфассал</summary>
+          <ol class="instruction-list" style="margin-top: 12px;">
+            <li>Тест аз 40 савол иборат аст ва барои анҷом 40 дақиқа вақт дода мешавад.</li>
+            <li>Барои ҳар савол танҳо як ҷавоб интихоб карда мешавад (A, B, C ё D).</li>
+            <li>Ҳангоми пахш ба вариант, ҷавоб фавран сабт мешавад.</li>
+            <li>Тугмаи «Навбатӣ» ба саволи дигар мегузарад, «Қаблӣ» ба саволи пешина бармегардонад.</li>
+            <li>Ҳангоми тамом шудани вақт тест худкор анҷом меёбад.</li>
+            <li>Пас аз анҷом, натиҷа ва тавсияҳои ихтисосҳо дар саҳифаи натиҷа нишон дода мешаванд.</li>
+          </ol>
+        </details>
+      </section>
+
+      <div class="card">
+        <div class="progress-wrap">
+          <div class="progress-head">
+            <div id="progressLabel">Савол 1 аз 40</div>
+            <div id="subjectLabel" class="muted"></div>
+          </div>
+          <div class="progress-bar">
+            <div id="progressFill" class="progress-fill"></div>
+          </div>
+        </div>
+
+        <h1 id="qText" class="question-text"></h1>
+        <img id="qImage" class="question-image" alt="Тасвири савол" hidden />
+        <div id="options" class="options"></div>
+
+        <div class="btn-row" style="margin-top:14px;">
+          <button id="prevBtn" class="btn-secondary">Қаблӣ</button>
+          <button id="nextBtn" class="btn-primary">Навбатӣ</button>
+          <button id="finishBtn" class="btn-primary" hidden>Анҷоми тест</button>
+        </div>
+        <div id="error" class="error"></div>
+      </div>
+    </main>
+
+    <script src="/static/test.js"></script>
+  </body>
+</html>

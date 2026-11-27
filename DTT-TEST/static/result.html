@@ -1,0 +1,91 @@
+﻿<!doctype html>
+<html lang="tg">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Натиҷаҳои тест</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="container top-inner">
+        <div class="brand">Натиҷаҳо</div>
+        <a class="btn btn-secondary" href="/">Аз нав гузаштан</a>
+      </div>
+    </header>
+
+    <main class="container">
+      <section id="processingCard" class="card processing-card">
+        <div class="processing-wrap">
+          <div class="spinner"></div>
+          <h2 class="section-title" style="margin-bottom: 6px">Натиҷаҳо таҳлил шуда истодаанд<span id="processingDots">...</span></h2>
+          <p id="processingText" class="muted">Маълумот ҷамъоварӣ ва ҳисоб карда мешавад.</p>
+          <div class="processing-progress">
+            <div id="processingProgress" class="processing-progress-fill"></div>
+          </div>
+          <div class="processing-meta"><span>Пешрафт</span><span id="processingPercent">0%</span></div>
+        </div>
+      </section>
+
+      <h1 class="page-title result-phase" id="titlePhase">Натиҷаҳо ва тавсияҳои шумо</h1>
+      <p class="subtitle result-phase" id="subtitlePhase">Таҳлили зуд барои профили дониш ва эҳтимоли дохилшавӣ.</p>
+
+      <section class="card result-phase" id="kpiPhase">
+        <div class="kpis">
+          <div class="kpi">
+            <div class="muted">Натиҷаи умумӣ</div>
+            <div id="overall" class="v">0%</div>
+          </div>
+          <div class="kpi">
+            <div class="muted">Зергурӯҳи тавсияшуда</div>
+            <div id="subgroup" class="v" style="font-size:18px;">-</div>
+          </div>
+          <div class="kpi">
+            <div class="muted">Манбаи пешгӯӣ</div>
+            <div id="modelSource" class="v" style="font-size:16px;">-</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="grid grid-2 result-phase" id="chartsPhase" style="margin-top:14px;">
+        <div class="card">
+          <h2 class="section-title">Холҳо аз рӯи фанҳо</h2>
+          <div class="bars">
+            <div class="bar-row"><div>TJ: <span id="valTajik">0%</span></div><div class="bar-track"><div id="barTajik" class="bar-fill"></div></div></div>
+            <div class="bar-row"><div>Math: <span id="valMath">0%</span></div><div class="bar-track"><div id="barMath" class="bar-fill"></div></div></div>
+            <div class="bar-row"><div>Chem: <span id="valChem">0%</span></div><div class="bar-track"><div id="barChem" class="bar-fill"></div></div></div>
+            <div class="bar-row"><div>Phys: <span id="valPhys">0%</span></div><div class="bar-track"><div id="barPhys" class="bar-fill"></div></div></div>
+          </div>
+        </div>
+        <div class="card">
+          <h2 class="section-title">Профили дониш (Radar)</h2>
+          <canvas id="radar" width="380" height="280"></canvas>
+        </div>
+      </section>
+
+      <section class="card result-phase" id="recPhase" style="margin-top:14px;">
+        <h2 class="section-title">Top-5 ихтисосҳо</h2>
+        <div id="rows" class="recos"></div>
+      </section>
+
+      <section class="card result-phase" id="algoPhase" style="margin-top:14px;">
+        <h2 class="section-title">Алгоритми тавсия чӣ гуна кор мекунад</h2>
+        <div class="muted">Система тавсияҳоро аз рӯи натиҷаи тест ва маълумоти таърихии қабул ҳисоб мекунад.</div>
+        <div class="muted" style="margin-top:8px;">1) Барои ҳар фан фоизи ҷавоби дуруст ҳисоб мешавад (TJ, Math, Chem, Phys).</div>
+        <div class="muted" style="margin-top:6px;">2) Бали умумӣ бо вазнҳо ҳисоб мешавад: 0.15*TJ + 0.35*Math + 0.20*Chem + 0.30*Phys.</div>
+        <div class="muted" style="margin-top:6px;">3) Барои ҳар ихтисос ду нишондиҳанда ҳисоб мешавад: <strong>Fit</strong> (мувофиқат бо балҳои таърихӣ) ва <strong>Profile</strong> (мувофиқати профили фанҳо).</div>
+        <div class="muted" style="margin-top:6px;">4) Холи ниҳоии тавсия: <strong>FinalScore = 0.7*Fit + 0.3*Profile</strong>.</div>
+        <div class="muted" style="margin-top:6px;">5) Top-5 аз рӯи FinalScore интихоб мешавад.</div>
+        <div class="muted" style="margin-top:6px;">6) Сатри «Ройгон (сол ба сол)» минимум/максимуми таърихии балро барои таҳсили ройгон нишон медиҳад.</div>
+      </section>
+
+      <section class="card result-phase" id="answersPhase" style="margin-top:14px;">
+        <h2 class="section-title">Ҷавобҳои шумо</h2>
+        <div id="answersList" class="answers"></div>
+      </section>
+
+      <div id="error" class="error"></div>
+    </main>
+    <script src="/static/result.js"></script>
+  </body>
+</html>
