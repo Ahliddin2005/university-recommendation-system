@@ -8,6 +8,18 @@ A Go-based educational decision-support prototype that helps prospective applica
 - Linear-regression-based admission model and historical-style admissions distributions.
 - Administrative tools for importing questions, admissions history and grouping rules.
 
+## Application walkthrough
+
+The original interface is in Tajik. The screenshots show a local demonstration using synthetic data; match percentages are model outputs, not validated admission probabilities.
+
+| Feature | What the demonstration shows |
+| --- | --- |
+| Registration | A 40-question, 40-minute assessment across four subjects |
+| Timed assessment | Multiple-choice questions, progress tracking and navigation |
+| Physics assessment | Support for questions with diagrams |
+| Results | Overall score, per-subject scores and a radar chart |
+| Recommendations | Five ranked specializations with fit scores and example 2022–2024 admission ranges |
+
 ## Technology
 Go 1.23 · Gin · HTML/CSS/JavaScript · CSV and JSON storage. PostgreSQL migrations and import utilities are included; the main application uses a file-backed store. Neural-network and random-forest files are baseline placeholders, not independently trained models.
 
