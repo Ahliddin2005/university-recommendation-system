@@ -20,6 +20,32 @@ The original interface is in Tajik. The screenshots show a local demonstration u
 | Results | Overall score, per-subject scores and a radar chart |
 | Recommendations | Five ranked specializations with fit scores and example 2022–2024 admission ranges |
 
+## Screenshots
+
+### Applicant registration
+
+![Applicant registration](docs/screenshots/01-homepage.png)
+
+### Timed assessment
+
+![Timed assessment](docs/screenshots/02-timed-assessment.png)
+
+### Diagram-based questions
+
+![Diagram-based questions](docs/screenshots/03-physics-assessment.png)
+
+### Subject scores and radar chart
+
+![Subject scores and radar chart](docs/screenshots/04-results-dashboard.png)
+
+### Ranked specializations
+
+![Ranked specializations](docs/screenshots/05-recommendations-top.png)
+
+### Remaining recommendations
+
+![Remaining recommendations](docs/screenshots/06-recommendations-continued.png)
+
 ## Technology
 Go 1.23 · Gin · HTML/CSS/JavaScript · CSV and JSON storage. PostgreSQL migrations and import utilities are included; the main application uses a file-backed store. Neural-network and random-forest files are baseline placeholders, not independently trained models.
 
